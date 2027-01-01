@@ -32,7 +32,7 @@
 
 ###
 
-<h2 align="left">hi, im new here</h2>
+<h2 align="left">hi, lol</h2>
 
 ###
 <picture>
